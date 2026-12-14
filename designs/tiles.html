@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="icon" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fidel Labs · C · Tiles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Noto+Sans+Ethiopic:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#b3261e;--ink:#121110;--paper:#f4f1ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 15px/1.35 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:28rem;margin:0 auto;padding:1.2rem .9rem 2rem}
+.am{font-family:"Noto Sans Ethiopic",sans-serif}
+header{display:flex;align-items:flex-end;justify-content:space-between;margin:.4rem .2rem 1rem}
+h1{font:800 2.7rem/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;margin:0}
+h1 span{color:var(--red)}
+header p{margin:0;text-align:right;font-size:.8rem;line-height:1.3}
+header p .am{display:block;font-weight:800;color:var(--red);font-size:.85rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.t{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:9.5rem;padding:.8rem;border-radius:1.1rem;overflow:hidden;color:#fff;text-decoration:none;background:var(--ink) center/cover}
+.t::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78))}
+.t>*{position:relative}
+.t.wide{grid-column:1/-1;min-height:13rem}
+.t b{font:800 1.45rem/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+.t small{font-size:.8rem;opacity:.85;margin-top:.25rem}
+.t svg{position:absolute;top:.8rem;left:.8rem;width:1.5rem;height:1.5rem}
+.t .badge{position:absolute;top:.8rem;right:.8rem;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;background:var(--red);padding:.3rem .55rem;border-radius:2rem}
+.t .badge.soon{background:rgba(255,255,255,.2);backdrop-filter:blur(8px)}
+.t img.ic{position:absolute;top:.8rem;left:.8rem;width:3rem;height:3rem;border-radius:.75rem;border:2px solid rgba(255,255,255,.7)}
+.t.off{filter:grayscale(.6);opacity:.75}
+.t.solid{background:var(--red)}
+.t.solid::before{display:none}
+footer{text-align:center;font-size:.78rem;color:#6d675e;margin-top:1.6rem}
+footer a{color:#6d675e}
+</style></head><body><main>
+<header><img src="../assets/logo.png" alt="Fidel Labs logo" style="width:3.4rem;height:3.4rem;border-radius:.85rem;align-self:center;margin-right:.6rem"><h1 style="margin-right:auto">Fidel<br><span>Labs.</span></h1><p><span class="am">ለየዕለቱ የኦርቶዶክስ መተግበሪያዎች</span>Orthodox apps<br>for every day</p></header>
+<div class="grid">
+ <a class="t wide" href="https://apps.apple.com/app/mezmurfaith/id6832461731" style="background-image:url(../assets/paintings/reel3-praying.jpg)"><img class="ic" src="../assets/mezmurfaith.png" alt=""><span class="badge">App Store</span><b>MezmurFaith</b><small>Mezmur lyrics in Tigrinya and English</small></a>
+ <div class="t wide off" style="background-image:url(../assets/paintings/reel2-dawn-church.jpg)"><img class="ic" src="../assets/maedot.png" alt=""><span class="badge soon">Coming soon</span><b>Maedot <span class="am">ማዕዶት</span></b><small>Prayers, Synaxarium, Bible and calendar</small></div>
+ <a class="t" href="https://www.tiktok.com/@fidellabsapp" style="background-image:url(../assets/paintings/sun-yared.jpg)"><svg><use href="../assets/icons.svg#tt"/></svg><b>TikTok</b><small>@fidellabsapp</small></a>
+ <a class="t" href="https://www.youtube.com/@fidellabs" style="background-image:url(../assets/paintings/thu-cherubim.jpg)"><svg><use href="../assets/icons.svg#yt"/></svg><b>YouTube</b><small>@fidellabs</small></a>
+ <a class="t" href="https://www.instagram.com/fidellabs/" style="background-image:url(../assets/paintings/wed-selassie.jpg)"><svg><use href="../assets/icons.svg#ig"/></svg><b>Instagram</b><small>@fidellabs</small></a>
+ <div class="t off" style="background-image:url(../assets/paintings/sun-fasts-monk.jpg)"><svg><use href="../assets/icons.svg#fb"/></svg><b>Facebook</b><small>Coming soon</small></div>
+ <a class="t wide solid" href="mailto:hello@fidellabs.app" style="min-height:6rem"><svg><use href="../assets/icons.svg#em"/></svg><b>Say hello</b><small>hello@fidellabs.app</small></a>
+</div>
+<footer><a href="../mezmurfaith/privacy/">MezmurFaith privacy</a> · <a href="../maedot/privacy/">Maedot privacy</a> · <a href="../maedot/support/">Support</a><br>© 2026 Fidel Labs</footer>
+</main></body></html>

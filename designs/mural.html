@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="icon" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fidel Labs · A · Mural</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Serif+Ethiopic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font:16px/1.4 -apple-system,system-ui,sans-serif;background:#1a120c}
+.bg{position:fixed;inset:0;background:url(../assets/paintings/story-nativity.jpg) center 20%/cover;z-index:-2}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,0) 0%,rgba(20,12,6,.15) 30%,rgba(20,12,6,.88) 62%,#140c06 100%)}
+main{max-width:28rem;margin:0 auto;padding:44vh 1.2rem 2.5rem}
+.am{font-family:"Noto Serif Ethiopic",serif}
+h1{font:700 3rem/1 "Fraunces",serif;margin:0;letter-spacing:-.02em}
+h1 small{display:block;font:700 1.25rem/1.6 "Noto Serif Ethiopic",serif;color:#f3c8b8;letter-spacing:0;margin-top:.4rem}
+.lede{margin:.7rem 0 1.4rem;color:#e9dfd4;font-size:1.02rem}
+.row{display:flex;gap:.55rem;margin-bottom:1.6rem}
+.row a{flex:1;display:grid;place-items:center;height:3rem;border-radius:.9rem;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.row a.off{opacity:.35;pointer-events:none}
+.row svg{width:1.35rem;height:1.35rem}
+.app{display:flex;gap:.9rem;align-items:center;padding:.8rem;border-radius:1.2rem;margin-bottom:.7rem;text-decoration:none;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.app img{width:3.6rem;height:3.6rem;border-radius:.85rem}
+.app b{font:700 1.2rem "Fraunces",serif;display:block}
+.app span{font-size:.85rem;color:#e0d4c8}
+.app i{margin-left:auto;font-style:normal;font-size:.8rem;font-weight:600;padding:.45rem .8rem;border-radius:2rem;background:#fff;color:#140c06;white-space:nowrap}
+.app i.soon{background:none;color:#e0d4c8;border:1px solid rgba(255,255,255,.3)}
+footer{text-align:center;font-size:.78rem;color:#b9ab9c;margin-top:2rem}
+footer a{color:#b9ab9c}
+</style></head><body>
+<div class="bg"></div>
+<main>
+<img src="../assets/logo.png" alt="Fidel Labs logo" style="width:4.2rem;height:4.2rem;border-radius:1rem;margin-bottom:.8rem;box-shadow:0 6px 20px rgba(0,0,0,.35)">
+<h1>Fidel Labs<small>ለየዕለቱ የኦርቶዶክስ መተግበሪያዎች</small></h1>
+<p class="lede">Orthodox apps for every day, made for Ethiopians and Eritreans everywhere.</p>
+<nav class="row">
+ <a href="https://www.instagram.com/fidellabs/" aria-label="Instagram"><svg><use href="../assets/icons.svg#ig"/></svg></a>
+ <a href="https://www.tiktok.com/@fidellabsapp" aria-label="TikTok"><svg><use href="../assets/icons.svg#tt"/></svg></a>
+ <a href="https://www.youtube.com/@fidellabs" aria-label="YouTube"><svg><use href="../assets/icons.svg#yt"/></svg></a>
+ <a class="off" aria-label="Facebook, coming soon"><svg><use href="../assets/icons.svg#fb"/></svg></a>
+ <a href="mailto:hello@fidellabs.app" aria-label="Email"><svg><use href="../assets/icons.svg#em"/></svg></a>
+</nav>
+<a class="app" href="https://apps.apple.com/app/mezmurfaith/id6832461731"><img src="../assets/mezmurfaith.png" alt=""><div><b>MezmurFaith</b><span>Mezmur lyrics in Tigrinya and English</span></div><i>Get</i></a>
+<div class="app"><img src="../assets/maedot.png" alt=""><div><b>Maedot <span class="am">ማዕዶት</span></b><span>Prayers, Synaxarium, Bible, calendar</span></div><i class="soon">Soon</i></div>
+<footer><a href="../mezmurfaith/privacy/">MezmurFaith privacy</a> · <a href="../maedot/privacy/">Maedot privacy</a> · <a href="../maedot/support/">Support</a><br>© 2026 Fidel Labs</footer>
+</main></body></html>

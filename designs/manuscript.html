@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="icon" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fidel Labs · B · Manuscript</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Noto+Serif+Ethiopic:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--vel:#efe6d2;--ink:#231a12;--red:#a3271c;--grn:#2f5d3a;--blu:#22406e}
+*{box-sizing:border-box}
+body{margin:0;background:#d9ccb2;color:var(--ink);font:500 1.15rem/1.45 "Cormorant Garamond",Georgia,serif}
+.page{max-width:27rem;margin:0 auto;min-height:100vh;background:var(--vel);padding:1.4rem 1.4rem 2rem;box-shadow:0 0 0 1px #c9b996,0 10px 40px rgba(60,40,10,.25)}
+/* harag: the coloured interlace band at the head of a Ge'ez manuscript page */
+.harag{height:1.6rem;border:2px solid var(--ink);background:
+ repeating-linear-gradient(45deg,transparent 0 6px,var(--ink) 6px 8px),
+ repeating-linear-gradient(-45deg,var(--red) 0 6px,var(--grn) 6px 8px,var(--blu) 8px 14px,var(--ink) 14px 16px)}
+.am{font-family:"Noto Serif Ethiopic",serif}
+.title{text-align:center;margin:1.2rem 0 .2rem}
+.title .am{display:block;font-weight:800;font-size:2.3rem;color:var(--red);line-height:1.15}
+.title b{display:block;font-size:1.9rem;letter-spacing:.06em;text-transform:uppercase;margin-top:.2rem}
+.sub{text-align:center;font-style:italic;margin:0 0 1rem}
+.mini{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border:2px solid var(--ink);outline:5px solid var(--vel);outline-offset:-9px;margin:.4rem 0 1rem}
+h2{font:800 .95rem "Noto Serif Ethiopic",serif;color:var(--red);text-align:center;margin:1.4rem 0 .5rem}
+h2::before,h2::after{content:" ፨ "}
+ol{list-style:none;margin:0;padding:0}
+li a,li div{display:flex;align-items:baseline;gap:.6rem;padding:.55rem .2rem;border-bottom:1px solid #c8b893;color:var(--ink);text-decoration:none}
+li a::before,li div::before{content:"✠";color:var(--red)}
+li span{margin-left:auto;font-style:italic;font-size:1rem;color:#6a5a44}
+li a:active{background:#e4d8bd}
+li .off{opacity:.5}
+li em{font-style:normal;font-weight:700}
+.apps li img{width:2.2rem;height:2.2rem;border-radius:.5rem;align-self:center}
+footer{text-align:center;font-size:.95rem;margin-top:1.6rem;color:#6a5a44}
+footer a{color:#6a5a44}
+.harag.end{margin-top:1.2rem}
+</style></head><body>
+<div class="page">
+<div class="harag"></div>
+<img src="../assets/logo.png" alt="Fidel Labs logo" style="display:block;width:4.6rem;height:4.6rem;margin:1.1rem auto 0;border-radius:1rem;border:2px solid var(--ink)">
+<div class="title" style="margin-top:.5rem"><span class="am">ፊደል ላብስ</span><b>Fidel Labs</b></div>
+<p class="sub">Orthodox apps for every day</p>
+<img class="mini" src="../assets/paintings/sun-yared.jpg" alt="Painting of Kidus Yared singing before the king">
+<h2>መተግበሪያዎች</h2>
+<ol class="apps">
+ <li><a href="https://apps.apple.com/app/mezmurfaith/id6832461731"><img src="../assets/mezmurfaith.png" alt=""><em>MezmurFaith</em><span>App Store →</span></a></li>
+ <li><div class="off"><img src="../assets/maedot.png" alt=""><em>Maedot <span class="am" style="margin:0;font-style:normal;color:inherit">ማዕዶት</span></em><span>coming soon</span></div></li>
+</ol>
+<h2>ይከተሉን</h2>
+<ol>
+ <li><a href="https://www.instagram.com/fidellabs/"><em>Instagram</em><span>@fidellabs</span></a></li>
+ <li><a href="https://www.tiktok.com/@fidellabsapp"><em>TikTok</em><span>@fidellabsapp</span></a></li>
+ <li><a href="https://www.youtube.com/@fidellabs"><em>YouTube</em><span>@fidellabs</span></a></li>
+ <li><div class="off"><em>Facebook</em><span>coming soon</span></div></li>
+ <li><a href="mailto:hello@fidellabs.app"><em>Write to us</em><span>hello@fidellabs.app</span></a></li>
+</ol>
+<div class="harag end"></div>
+<footer><a href="../mezmurfaith/privacy/">MezmurFaith privacy</a> · <a href="../maedot/privacy/">Maedot privacy</a> · <a href="../maedot/support/">Support</a><br>© 2026 Fidel Labs</footer>
+</div></body></html>
