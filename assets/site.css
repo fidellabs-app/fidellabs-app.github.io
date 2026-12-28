@@ -1,0 +1,251 @@
+/* Fidel Labs website. Phone first; tablets from 46em, computers from 68em. */
+:root{--red:#b3261e;--ink:#121110;--paper:#f4f1ea;--line:#d8d1c3;--muted:#5f594f;--side:clamp(1.1rem,3.4vw,3.5rem)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.55 "Bricolage Grotesque",system-ui,sans-serif}
+.am{font-family:"Noto Sans Ethiopic",sans-serif}
+b .am,h2 .am{line-height:0}
+a{color:var(--red);text-decoration-thickness:.07em;text-underline-offset:.16em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:4px;border-radius:.3rem}
+::selection{background:var(--red);color:#fff}
+img,svg{max-width:100%}
+[id]{scroll-margin-top:1.6rem}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6vw,6rem);line-height:.95}
+h2{font-size:clamp(1.9rem,3.3vw,3.2rem);line-height:1}
+h3{font-size:1.35rem;line-height:1.15;letter-spacing:-.02em}
+p{margin:0 0 1em;max-width:65ch;text-wrap:pretty}
+ul,ol,dl{margin:0;padding:0}
+li{list-style:none}
+.lead{font-size:clamp(1.15rem,1.5vw,1.45rem);line-height:1.42}
+.btn{display:inline-block;padding:.8rem 1.3rem;border-radius:2rem;background:var(--red);color:#fff;font-weight:700;line-height:1.2;text-decoration:none}
+
+/* Home: brand, menu and tiles */
+.hero{max-width:28rem;margin:0 auto;padding:1.2rem .9rem 2rem;font-size:15px;font-weight:500;line-height:1.35}
+.top{display:flex;align-items:flex-end;justify-content:space-between;margin:.4rem .2rem .6rem}
+.top img{width:3.4rem;height:3.4rem;border-radius:25%;align-self:center;margin-right:.6rem}
+.top h1{margin-right:auto;font-size:2.7rem;line-height:.9;letter-spacing:-.04em}
+.top h1 span,.brand span{color:var(--red)}
+.top p{margin:0;text-align:right;font-size:.8rem;line-height:1.3}
+.top p .am{display:block;font-weight:800;color:var(--red);font-size:.85rem}
+.menu{display:flex;justify-content:space-between;margin:0 .2rem .3rem}
+.menu a{padding:.75rem 0;color:inherit;font-weight:700;font-size:clamp(.86rem,4.1vw,1rem);line-height:1.3;text-decoration:none}
+.menu a[aria-current]{color:var(--red);text-decoration:underline;text-decoration-thickness:.12em;text-underline-offset:.35em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.t{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:9.5rem;padding:.8rem;border-radius:1.1rem;overflow:hidden;color:#fff;text-decoration:none;background:var(--ink) center/cover}
+.t::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78))}
+.t>*{position:relative}
+.t.wide{grid-column:1/-1;min-height:17rem}
+.t b{font-weight:800;font-size:1.45rem;line-height:1;letter-spacing:-.02em}
+.t small{font-size:.8rem;opacity:.85;margin-top:.25rem}
+.t svg{position:absolute;top:.8rem;left:.8rem;width:1.5rem;height:1.5rem}
+.t .badge{position:absolute;top:.8rem;right:.8rem;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;background:var(--red);padding:.3rem .55rem;border-radius:2rem}
+.t .ic{position:absolute;top:.8rem;left:.8rem;width:3rem;height:3rem;border-radius:.75rem;border:2px solid rgba(255,255,255,.7)}
+.t.app{background-image:var(--art)}
+.t.solid{background:var(--red);min-height:6rem}
+.t.solid::before{display:none}
+
+/* Every other page: brand and menu on top */
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 2rem;padding:1rem var(--side) .4rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:inherit;font-weight:800;font-size:1.5rem;line-height:1;letter-spacing:-.04em;text-decoration:none}
+.brand img{width:2.6rem;height:2.6rem;border-radius:25%}
+.bar .menu{flex:1 1 20rem;margin:0}
+
+/* Sections run the full width and keep their text inside 90rem */
+.band{padding:clamp(3rem,6vw,6.5rem) max(var(--side),(100% - 90rem)/2)}
+.band+.band{padding-top:clamp(1rem,2vw,2rem)}
+.head{display:grid;gap:1.8rem;padding:clamp(1.6rem,3vw,3rem) max(var(--side),(100% - 90rem)/2) clamp(1rem,2vw,2rem)}
+.head h1{margin-bottom:1.4rem}
+.head p{margin-bottom:0}
+.head img{display:block;width:100%;height:auto;border-radius:1.4rem}
+.head .crop{aspect-ratio:3/2;object-fit:cover;object-position:50% 22%}
+.head>h1{margin:0}
+.intro{display:grid;gap:.8rem;margin-bottom:2rem}
+.intro p{margin:0}
+.red{background:var(--red);color:#fff}
+.band+.red,.red+.band{padding-top:clamp(3rem,6vw,6.5rem)}
+.red .btn{background:#fff;color:var(--red)}
+.red .lead,.plan .lead{margin:1.2rem 0 0}
+.red a:focus-visible{outline-color:#fff}
+.do{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem;margin:1.6rem 0 0;max-width:none}
+
+.row{display:grid;gap:1.8rem;align-items:center}
+.split{display:grid;gap:1.4rem}
+.phones{display:flex;justify-content:center;gap:5%;aspect-ratio:1.12;padding:2rem 6% 0;border-radius:1.4rem;overflow:hidden;background:var(--red)}
+.phones.ink{background:var(--ink)}
+.phones img{width:46%;max-width:17.5rem;height:auto;align-self:flex-start;border:.35rem solid #2b2826;border-radius:1.8rem}
+.phones img+img{margin-top:3rem}
+.row h2{margin-bottom:1.1rem}
+.points{margin:0 0 1.2rem}
+.points li{padding:.6rem 0;border-top:1px solid var(--line)}
+.points li:last-child{border-bottom:1px solid var(--line)}
+
+/* Paintings with a name and a line of text */
+.wall{display:grid;gap:1.3rem}
+.wall li>*{display:grid;grid-template:auto 1fr/6.6rem 1fr;gap:.3rem 1rem;color:inherit;text-decoration:none}
+.wall img{grid-row:1/3;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:1rem}
+.wall b{align-self:end;font-weight:800;font-size:1.45rem;line-height:1.05;letter-spacing:-.02em}
+.wall p{margin:0;font-size:1rem;line-height:1.45}
+.wall small{display:block;margin-top:.3rem;color:var(--muted);font-size:.95rem}
+.five img{aspect-ratio:1}
+.five .up,.tall{object-position:top}
+
+.faq h2{margin-bottom:1rem}
+.faq+.faq{margin-top:3.4rem}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:1.2rem;padding:1rem 0;font-weight:700;font-size:1.15rem;line-height:1.3;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:1rem;height:1rem;background:linear-gradient(var(--red),var(--red)) center/100% 2.5px no-repeat,linear-gradient(var(--red),var(--red)) center/2.5px 100% no-repeat}
+.faq [open] summary::after{background-size:100% 2.5px,0 0}
+.faq details p{margin:0 0 1.2rem}
+.topics{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;margin-bottom:1.6rem;font-weight:700}
+.topics a{padding:.5rem 0}
+
+.names{display:grid;gap:2rem}
+.names dt{color:var(--red);font-weight:800;font-size:clamp(2.3rem,4.8vw,4.6rem);line-height:1;letter-spacing:-.04em}
+.names dd{margin:.8rem 0 0;max-width:38ch}
+.table{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:.85rem 1rem .85rem 0;border-top:1px solid var(--line);vertical-align:top;line-height:1.35}
+tr:last-child>*{border-bottom:1px solid var(--line)}
+.cmp{margin:1.4rem 0 1.8rem}
+.cmp thead *{border:0}
+.cmp thead th{font-weight:800;font-size:1.15rem;letter-spacing:-.01em;vertical-align:bottom}
+.cmp tbody th{width:27%;color:var(--muted);font-weight:400}
+.years li{display:grid;grid-template-columns:5.6rem 1fr;gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.years li:last-child{border-bottom:1px solid var(--line)}
+.years b{color:var(--red);font-weight:800;font-size:1.25rem;line-height:1.25;letter-spacing:-.02em}
+.years p,.set p{margin:0}
+.tall{display:none}
+.set{display:grid;gap:2rem 2.2rem}
+.set h3{margin-bottom:.35rem}
+.plan{display:grid;gap:1.8rem;align-items:center}
+.plan svg{display:block;width:100%;max-width:26rem;margin:0 auto}
+.plan ol{margin-top:1.6rem}
+.plan li{display:grid;grid-template-columns:2.6rem 1fr;gap:1rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+.plan li:last-child{border-bottom:1px solid var(--line)}
+.plan i{display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--ink);color:#fff;font-style:normal;font-weight:800}
+.plan p{margin:.3rem 0 0}
+
+.dates th{font-weight:800;font-size:1.25rem;line-height:1.2;letter-spacing:-.02em}
+.dates td:first-child{color:var(--red);font-weight:700;white-space:nowrap}
+.dates tr{display:grid;gap:.15rem;border-top:1px solid var(--line);padding:.9rem 0}
+.dates tr:last-child{border-bottom:1px solid var(--line)}
+.dates tr>*{border:0!important;padding:0}
+.dates .next th::after{content:"Next";display:inline-block;margin-left:.6rem;padding:.25rem .6rem;border-radius:2rem;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:0;vertical-align:middle}
+.days{columns:2;column-gap:1.6rem;margin-bottom:1.8rem}
+.days li{display:flex;gap:.8rem;break-inside:avoid;padding:.5rem 0;line-height:1.3}
+.days b{flex:none;width:1.8rem;color:var(--red);font-weight:800}
+
+.gallery{columns:21rem;column-gap:2rem}
+.gallery figure{break-inside:avoid;margin:0;padding-bottom:2.6rem}
+.gallery img{display:block;width:100%;height:auto;margin-bottom:1rem;border-radius:1.4rem}
+.gallery h2{font-size:1.9rem;line-height:1.05}
+.gallery .when{margin:.35rem 0 .5rem;color:var(--red);font-weight:700}
+.gallery p{margin:0}
+
+.foot{display:grid;gap:2.2rem;padding:3rem max(var(--side),(100% - 90rem)/2) 2.4rem;background:var(--ink);color:#dcd6ca;font-size:1rem}
+.foot a{color:inherit}
+.foot a:focus-visible{outline-color:#fff}
+.foot .brand{margin-bottom:1rem;color:#fff}
+.foot .brand span{color:#f0665b}
+.foot p{margin:0;max-width:44ch}
+.foot nav{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem 1.4rem}
+.foot h2{margin-bottom:.4rem;color:#fff;font-size:1.1rem;line-height:1.3;letter-spacing:-.01em}
+.foot li a{display:inline-block;padding:.3rem 0}
+
+@media (hover:hover){
+.t:hover b,.wall a:hover b,.menu a:hover{text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.14em}
+.btn:hover{background:var(--ink);color:#fff}
+.faq summary:hover{color:var(--red)}
+}
+
+/* Tablets and tall windows: the two paintings side by side, the links in one row */
+@media (min-width:46em){
+.hero{max-width:none;padding:1.5rem 1.5rem 2.5rem}
+.top{margin:0 0 .8rem}
+.top img{width:5.4rem;height:5.4rem;margin-right:1rem}
+.top h1{font-size:4.2rem}
+.top p{font-size:1.1rem}
+.top p .am{font-size:1.2rem}
+.menu{justify-content:flex-start;gap:2.2rem}
+.menu a{font-size:1.1rem}
+.hero .menu{margin:0 0 .8rem}
+.bar .menu{justify-content:flex-end}
+.grid{grid-template-columns:repeat(4,1fr);gap:1rem}
+.t small{font-size:.9rem}
+/* the name stands under the painting, so it never covers a face */
+.t.app{grid-column:span 2;display:grid;grid-template:1fr auto auto/auto 1fr auto;column-gap:.9rem;height:min(72vw,70svh);min-height:22rem;padding:0;overflow:visible;background:none;color:var(--ink)}
+.t.app::before{position:static;grid-area:1/1/2/-1;margin-bottom:.9rem;border-radius:1.4rem;background:var(--art-large) top/cover}
+.t.app .ic{position:static;grid-area:2/1/4/2;width:3.6rem;height:3.6rem;border:0;border-radius:.9rem}
+.t.app b{grid-area:2/2;align-self:end;font-size:clamp(1.5rem,3.2vw,2rem)}
+.t.app small{grid-area:3/2/4/4;font-size:clamp(.85rem,1.85vw,1.05rem)}
+.t.app .badge{position:static;grid-area:2/3;align-self:end;color:#fff}
+.t.solid{display:grid;grid-template-columns:auto 1fr;column-gap:.8rem;align-content:center;min-height:4.8rem;padding:.8rem 1rem}
+.t.solid svg{position:static;grid-row:1/3;align-self:center;width:1.9rem;height:1.9rem}
+.phones{aspect-ratio:auto;height:30rem}
+.wall{grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.wall li>*{display:block}
+.wall img{display:block;margin-bottom:.9rem;border-radius:1.4rem}
+.wall p{margin-top:.35rem}
+.five{grid-template-columns:repeat(5,1fr)}
+.five b{font-size:1.25rem}
+.names,.set{grid-template-columns:1fr 1fr}
+.days{columns:3}
+.dates tr{grid-template-columns:11rem 15rem 1fr;gap:1rem;align-items:baseline}
+.foot nav{grid-template-columns:repeat(4,auto);justify-content:space-between}
+}
+
+/* Computers */
+@media (min-width:68em){
+.head{grid-template-columns:5fr 6fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.intro{grid-template-columns:5fr 6fr;gap:clamp(2rem,5vw,5rem);align-items:end;margin-bottom:2.8rem}
+.row{grid-template-columns:6fr 5fr;gap:clamp(2rem,6vw,6rem)}
+.row.flip .phones{order:2}
+.row.flip{grid-template-columns:5fr 6fr}
+.phones{height:clamp(30rem,44vw,42rem);padding-top:3rem}
+.split{grid-template-columns:5fr 7fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+.tall{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;margin-top:2rem;border-radius:1.4rem}
+.set.four{grid-template-columns:repeat(4,1fr)}
+.set.three{grid-template-columns:repeat(3,1fr)}
+.plan{grid-template-columns:5fr 6fr;gap:clamp(2rem,5vw,5rem)}
+.plan svg{max-width:32rem}
+.topics{position:sticky;top:2rem;display:grid;justify-content:start;font-size:1.25rem}
+.days{columns:4}
+.dates tr{grid-template-columns:14rem 20rem 1fr}
+.foot{grid-template-columns:5fr 8fr;gap:3rem clamp(2rem,6vw,6rem);padding-top:4.5rem}
+}
+
+/* Home on a computer: everything on one screen, the paintings as tall as the window.
+   A poster is .74 of its height: that keeps the people at the bottom of the Maedot painting whole.
+   For a third app, repeat 3 posters and lower the 32vw. */
+@media (min-width:68em) and (min-aspect-ratio:3/2){
+.hero{--poster:min(32vw,(100svh - 10.7rem)*.74);display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) repeat(2,var(--poster));grid-template-rows:auto 1fr repeat(2,clamp(6rem,15.5svh,9.6vw)) auto;gap:1rem;max-width:215svh;min-height:100svh;padding:.6rem 1.25rem 1.25rem}
+.hero .grid{display:contents}
+.top{grid-area:1/1/3/3;align-self:start;flex-wrap:wrap;margin:.9rem 0 0}
+.top img{width:min(7vw,13.4svh,8.4rem);height:auto}
+.top h1{font-size:min(6vw,11.4svh,8rem)}
+.top p{flex-basis:100%;margin-top:1.2rem;text-align:left}
+.top p br{display:none}
+.hero .menu{grid-area:1/3/2/-1;margin:0;gap:2.6rem}
+.t{min-height:0}
+.t.app{grid-area:2/auto/-1/auto;height:auto;min-height:0}
+.t.app b{font-size:clamp(1.5rem,2.3vw,2.4rem)}
+.t.app small{font-size:clamp(.88rem,1.15vw,1.15rem)}
+.t:not(.app){display:grid;grid-template-columns:auto 1fr;column-gap:.6rem;align-content:end;padding:.8rem}
+.t:not(.app) svg{position:relative;top:0;left:0;grid-row:1/3;align-self:center;width:1.4rem;height:1.4rem}
+.t:not(.app) b{font-size:clamp(1.15rem,1.55vw,1.6rem)}
+.t:not(.app) small{font-size:clamp(.78rem,1vw,.95rem)}
+.hero .solid{grid-column:1/3;align-content:center;min-height:4.4rem;padding:.8rem 1.1rem}
+.hero .solid svg{width:1.8rem;height:1.8rem}
+}
+/* Short and wide windows: a wider poster ends above the heads at the bottom instead of cutting through them */
+@media (min-width:68em) and (min-aspect-ratio:103/50){
+.hero{--poster:min(36vw,(100svh - 10.7rem)*.93)}
+}
+/* Very large monitors: everything a size bigger */
+@media (min-width:130em) and (min-height:60em){
+html{font-size:125%}
+}

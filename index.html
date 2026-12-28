@@ -1,52 +1,102 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<link rel="icon" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fidel Labs · Orthodox apps</title>
-<meta name="description" content="Fidel Labs makes apps for Orthodox Ethiopians and Eritreans: MezmurFaith and Maedot.">
-<meta property="og:title" content="Fidel Labs">
-<meta property="og:description" content="Orthodox apps for every day: MezmurFaith and Maedot.">
-<meta property="og:image" content="https://fidellabs-app.github.io/assets/banner.jpg">
+<meta name="description" content="Fidel Labs makes apps for Orthodox Eritreans and Ethiopians: MezmurFaith and Maedot. Learn about the Church, its feasts and fasts, its saints, and the questions people ask.">
+<link rel="icon" href="/assets/favicon.png"><link rel="apple-touch-icon" href="/assets/favicon.png">
+<meta property="og:title" content="Fidel Labs · Orthodox apps">
+<meta property="og:description" content="Fidel Labs makes apps for Orthodox Eritreans and Ethiopians: MezmurFaith and Maedot. Learn about the Church, its feasts and fasts, its saints, and the questions people ask.">
+<meta property="og:image" content="https://fidellabs.app/assets/banner.jpg">
 <meta name="theme-color" content="#B3261E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Noto+Sans+Ethiopic:wght@600;800&display=swap" rel="stylesheet">
-<style>
-:root{--red:#b3261e;--ink:#121110;--paper:#f4f1ea}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:500 15px/1.35 "Bricolage Grotesque",system-ui,sans-serif}
-main{max-width:28rem;margin:0 auto;padding:1.2rem .9rem 2rem}
-.am{font-family:"Noto Sans Ethiopic",sans-serif}
-header{display:flex;align-items:flex-end;justify-content:space-between;margin:.4rem .2rem 1rem}
-h1{font:800 2.7rem/.9 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;margin:0}
-h1 span{color:var(--red)}
-header p{margin:0;text-align:right;font-size:.8rem;line-height:1.3}
-header p .am{display:block;font-weight:800;color:var(--red);font-size:.85rem}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
-.t{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:9.5rem;padding:.8rem;border-radius:1.1rem;overflow:hidden;color:#fff;text-decoration:none;background:var(--ink) center/cover}
-.t::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.78))}
-.t>*{position:relative}
-.t.wide{grid-column:1/-1;min-height:17rem}
-.t b{font:800 1.45rem/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
-.t small{font-size:.8rem;opacity:.85;margin-top:.25rem}
-.t svg{position:absolute;top:.8rem;left:.8rem;width:1.5rem;height:1.5rem}
-.t .badge{position:absolute;top:.8rem;right:.8rem;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;background:var(--red);padding:.3rem .55rem;border-radius:2rem}
-.t .badge.soon{background:rgba(255,255,255,.2);backdrop-filter:blur(8px)}
-.t img.ic{position:absolute;top:.8rem;left:.8rem;width:3rem;height:3rem;border-radius:.75rem;border:2px solid rgba(255,255,255,.7)}
-.t.off{filter:grayscale(.6);opacity:.75}
-.t.solid{background:var(--red)}
-.t.solid::before{display:none}
-footer{text-align:center;font-size:.78rem;color:#6d675e;margin-top:1.6rem}
-footer a{color:#6d675e}
-</style></head><body><main>
-<header><img src="assets/logo.png" alt="Fidel Labs logo" style="width:3.4rem;height:3.4rem;border-radius:.85rem;align-self:center;margin-right:.6rem"><h1 style="margin-right:auto">Fidel<br><span>Labs.</span></h1><p><span class="am">ለየዕለቱ የኦርቶዶክስ መተግበሪያዎች</span>Orthodox apps<br>for every day</p></header>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Noto+Sans+Ethiopic:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head><body>
+<main>
+<div class="hero">
+<header class="top"><img src="/assets/logo-large.webp" alt="Fidel Labs logo"><h1>Fidel<br><span>Labs.</span></h1><p><span class="am">ለየዕለቱ የኦርቶዶክስ መተግበሪያዎች</span>Orthodox apps <br>for every day</p></header>
+<nav class="menu" aria-label="Main"><a href="/#apps">Apps</a><a href="/church/">Church</a><a href="/feasts/">Feasts</a><a href="/saints/">Saints</a><a href="/questions/">Questions</a></nav>
 <div class="grid">
- <a class="t wide" href="https://apps.apple.com/app/mezmurfaith/id6832461731" style="background-image:url(assets/paintings/reel3-praying.jpg);background-position:center 18%"><img class="ic" src="assets/mezmurfaith.png" alt=""><span class="badge">App Store</span><b>MezmurFaith</b><small>Mezmur lyrics in Tigrinya and English</small></a>
- <a class="t wide" href="https://apps.apple.com/app/maedot-orthodox-prayers/id6844768376" style="background-image:url(assets/paintings/reel2-dawn-church.jpg);background-position:center 28%"><img class="ic" src="assets/maedot.png" alt=""><span class="badge">App Store</span><b>Maedot <span class="am">ማዕዶት</span></b><small>Prayers, Synaxarium, Bible and calendar</small></a>
- <a class="t" href="https://www.tiktok.com/@fidellabsapps" style="background-image:url(assets/paintings/sun-yared.jpg);background-position:left 25%"><svg><use href="assets/icons.svg#tt"/></svg><b>TikTok</b><small>@fidellabsapps</small></a>
- <a class="t" href="https://www.youtube.com/@fidellabs" style="background-image:url(assets/paintings/thu-cherubim.jpg);background-position:center 30%"><svg><use href="assets/icons.svg#yt"/></svg><b>YouTube</b><small>@fidellabs</small></a>
- <a class="t" href="https://www.instagram.com/fidellabs/" style="background-image:url(assets/paintings/wed-selassie.jpg);background-position:center 22%"><svg><use href="assets/icons.svg#ig"/></svg><b>Instagram</b><small>@fidellabs</small></a>
- <a class="t" href="https://www.facebook.com/FidelLabsapp/" style="background-image:url(assets/paintings/sun-fasts-monk.jpg);background-position:center 22%"><svg><use href="assets/icons.svg#fb"/></svg><b>Facebook</b><small>Fidel Labs</small></a>
- <a class="t wide solid" href="mailto:hello@fidellabs.app" style="min-height:6rem"><svg><use href="assets/icons.svg#em"/></svg><b>Say hello</b><small>hello@fidellabs.app</small></a>
+<a class="t wide app" href="https://apps.apple.com/app/mezmurfaith/id6832461731" style="--art:url(/assets/art/mezmurfaith-phone.webp);--art-large:url(/assets/art/mezmurfaith.webp);background-position:center 18%"><img class="ic" src="/assets/mezmurfaith.png" alt=""><span class="badge">App Store</span><b>MezmurFaith</b><small>Mezmur lyrics in Tigrinya and English</small></a>
+<a class="t wide app" href="https://apps.apple.com/app/maedot-orthodox-prayers/id6844768376" style="--art:url(/assets/art/maedot-phone.webp);--art-large:url(/assets/art/maedot.webp);background-position:center 28%"><img class="ic" src="/assets/maedot.png" alt=""><span class="badge">App Store</span><b>Maedot <span class="am">ማዕዶት</span></b><small>Prayers, Synaxarium, Bible and calendar</small></a>
+<a class="t" href="https://www.tiktok.com/@fidellabsapps" style="background-image:url(/assets/art/tile-yared.webp);background-position:left 25%"><svg aria-hidden="true"><use href="/assets/icons.svg#tt"/></svg><b>TikTok</b><small>@fidellabsapps</small></a>
+<a class="t" href="https://www.youtube.com/@fidellabs" style="background-image:url(/assets/art/tile-cherubim.webp);background-position:center 30%"><svg aria-hidden="true"><use href="/assets/icons.svg#yt"/></svg><b>YouTube</b><small>@fidellabs</small></a>
+<a class="t" href="https://www.instagram.com/fidellabs/" style="background-image:url(/assets/art/tile-selassie.webp);background-position:center 22%"><svg aria-hidden="true"><use href="/assets/icons.svg#ig"/></svg><b>Instagram</b><small>@fidellabs</small></a>
+<a class="t" href="https://www.facebook.com/FidelLabsapp/" style="background-image:url(/assets/art/tile-monk.webp);background-position:center 22%"><svg aria-hidden="true"><use href="/assets/icons.svg#fb"/></svg><b>Facebook</b><small>Fidel Labs</small></a>
+<a class="t wide solid" href="mailto:hello@fidellabs.app"><svg aria-hidden="true"><use href="/assets/icons.svg#em"/></svg><b>Say hello</b><small>hello@fidellabs.app</small></a>
 </div>
-<footer><a href="mezmurfaith/privacy/">MezmurFaith privacy</a> · <a href="maedot/privacy/">Maedot privacy</a> · <a href="maedot/support/">Support</a><br>© 2026 Fidel Labs</footer>
-</main></body></html>
+</div>
+
+<section class="band row" id="apps">
+<div class="phones"><img src="/assets/screens/mezmurfaith-tigrinya.webp" alt="A hymn in MezmurFaith, in Tigrinya" width="640" height="1400" loading="lazy"><img src="/assets/screens/mezmurfaith-latin.webp" alt="The same hymn in English letters" width="640" height="1400" loading="lazy"></div>
+<div>
+<h2>MezmurFaith</h2>
+<p class="lead">650 Tigrinya hymns with their words, sorted by category and singer, and a small collection in English.</p>
+<p>If you speak Tigrinya but find the Ge'ez letters hard to read, one tap shows the same hymn in English letters.</p>
+<ul class="points">
+<li>Search titles and lyrics</li>
+<li>Save favorites and make your own collections</li>
+<li>See the feasts and fasts, and get reminders</li>
+<li>Send in a hymn that is missing, or report a mistake</li>
+</ul>
+<p>Every hymn is free to read, with no ads and no account. MezmurFaith Pro is optional. It adds unlimited collections, private hymns of your own, and lyrics on the church TV or projector.</p>
+<p class="do"><a class="btn" href="https://apps.apple.com/app/mezmurfaith/id6832461731">Get MezmurFaith on the App Store</a><a href="/mezmurfaith/support/">Help</a><a href="/mezmurfaith/privacy/">Privacy</a></p>
+</div>
+</section>
+
+<section class="band row flip">
+<div class="phones ink"><img src="/assets/screens/maedot-calendar.webp" alt="The church calendar in Maedot" width="640" height="1391" loading="lazy"><img src="/assets/screens/maedot-bible.webp" alt="The Bible in Maedot, in four languages" width="640" height="1391" loading="lazy"></div>
+<div>
+<h2>Maedot <span class="am">ማዕዶት</span></h2>
+<p class="lead">Daily prayers of the Ethiopian and Eritrean Orthodox Tewahedo Church, in Ge'ez, Amharic, Tigrinya and English.</p>
+<p>Open it in the morning and you see the Ethiopian date, the saint or feast of the day, any fast, and the prayer for this hour.</p>
+<ul class="points">
+<li>The hours of prayer, Weddase Maryam, the Psalms and the Divine Liturgy</li>
+<li>The Synaxarium and the Bible readings for every day of the year</li>
+<li>The Bible in four languages, with search and bookmarks</li>
+<li>Ge'ez, Amharic and Tigrinya in Latin letters, if you don't read the script</li>
+</ul>
+<p>All prayers, readings and the calendar are free, with no ads and no account, and they work offline. Maedot Pro is optional. It adds highlights, notes, more reading plans and iCloud sync.</p>
+<p class="do"><a class="btn" href="https://apps.apple.com/app/maedot-orthodox-prayers/id6844768376">Get Maedot on the App Store</a><a href="/maedot/support/">Help</a><a href="/maedot/privacy/">Privacy</a></p>
+</div>
+</section>
+
+<section class="band red">
+<h2>Made for the Church</h2>
+<p class="lead">Fidel Labs is an independent developer. One person started it to help churches and Orthodox Christians all around the world.</p>
+<p class="do"><a class="btn" href="mailto:hello@fidellabs.app">Write to us</a></p>
+</section>
+
+<section class="band">
+<div class="intro"><h2>Get to know the Church</h2><p class="lead">Four short pages in plain English, for members of the Church and for anyone who is curious.</p></div>
+<ul class="wall">
+<li><a href="/church/"><img src="/assets/art/card-church.webp" alt="" width="640" height="800" loading="lazy"><b>The Church</b><p>What Tewahedo means, how the Church began, what it believes, and what to do when you visit.</p></a></li>
+<li><a href="/feasts/"><img src="/assets/art/card-feasts.webp" alt="" width="640" height="800" loading="lazy"><b>Feasts and fasts</b><p>The big feasts and fasts of 2027, each with its date.</p></a></li>
+<li><a href="/saints/"><img src="/assets/art/card-saints.webp" alt="" width="640" height="800" loading="lazy"><b>Saints</b><p>Mary, Mikael, Giyorgis, Arsema and more: who they are and when they are remembered.</p></a></li>
+<li><a href="/questions/"><img src="/assets/art/card-questions.webp" alt="" width="640" height="800" loading="lazy"><b>Questions</b><p>Why take off your shoes? What is a tabot? Short answers to what people ask.</p></a></li>
+</ul>
+</section>
+
+<section class="band split">
+<div><h2>Questions people ask</h2><p class="do"><a class="btn" href="/questions/">See all questions</a></p></div>
+<div class="faq">
+<details><summary>Why is Christmas on January 7?</summary><p>The Church celebrates it on the 29th of Tahsas in its own calendar. In the Western calendar that day falls on January 7.</p></details>
+<details><summary>Why do people take off their shoes?</summary><p>Because a church is holy ground. At the burning bush God told Moses to take off his sandals for the same reason (Exodus 3:5).</p></details>
+<details><summary>What do people eat when they fast?</summary><p>Food without meat, milk, butter or eggs, such as lentils, beans, vegetables and injera. Many also eat and drink nothing until noon, or until three in the afternoon during Great Lent.</p></details>
+<details><summary>I don't read Ge'ez letters. Can I use the apps?</summary><p>Yes. Every Tigrinya hymn in MezmurFaith can be read in English letters. Maedot does the same for its Ge'ez, Amharic and Tigrinya texts.</p></details>
+<details><summary>Are the apps free?</summary><p>Yes. Every hymn in MezmurFaith is free, and so are all the prayers, readings and calendar pages in Maedot. There are no ads. Each app has an optional Pro subscription with extras.</p></details>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div><a class="brand" href="/"><img src="/assets/logo-large.webp" alt="" width="512" height="512"><div>Fidel <span>Labs.</span></div></a>
+<p>Orthodox apps for every day, made for the Church by an independent developer.</p></div>
+<nav aria-label="More">
+<div><h2>Apps</h2><ul><li><a href="https://apps.apple.com/app/mezmurfaith/id6832461731">MezmurFaith</a></li><li><a href="https://apps.apple.com/app/maedot-orthodox-prayers/id6844768376">Maedot</a></li></ul></div>
+<div><h2>The Church</h2><ul><li><a href="/church/">Church</a></li><li><a href="/feasts/">Feasts and fasts</a></li><li><a href="/saints/">Saints</a></li><li><a href="/questions/">Questions</a></li></ul></div>
+<div><h2>Help</h2><ul><li><a href="/mezmurfaith/support/">MezmurFaith help</a></li><li><a href="/mezmurfaith/privacy/">MezmurFaith privacy</a></li><li><a href="/maedot/support/">Maedot help</a></li><li><a href="/maedot/privacy/">Maedot privacy</a></li></ul></div>
+<div><h2>Follow and write</h2><ul><li><a href="https://www.tiktok.com/@fidellabsapps">TikTok</a></li><li><a href="https://www.youtube.com/@fidellabs">YouTube</a></li><li><a href="https://www.instagram.com/fidellabs/">Instagram</a></li><li><a href="https://www.facebook.com/FidelLabsapp/">Facebook</a></li><li><a href="mailto:hello@fidellabs.app">hello@fidellabs.app</a></li></ul></div>
+</nav>
+<p>© 2026 Fidel Labs</p>
+</footer>
+</body></html>
