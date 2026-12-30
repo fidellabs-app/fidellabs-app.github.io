@@ -1,0 +1,12 @@
+# Keys, certificates and passwords
+.DS_Store
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.cer
+*.jks
+*.keystore
+keystore.properties
+*.mobileprovision
