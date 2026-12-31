@@ -38,7 +38,7 @@ li{list-style:none}
 .t>*{position:relative}
 .t.wide{grid-column:1/-1;min-height:17rem}
 .t b{font-weight:800;font-size:1.45rem;line-height:1;letter-spacing:-.02em}
-.t small{font-size:.8rem;opacity:.85;margin-top:.25rem}
+.t small{font-size:.8rem;opacity:.85;margin-top:.25rem;text-wrap:balance}
 .t svg{position:absolute;top:.8rem;left:.8rem;width:1.5rem;height:1.5rem}
 .t .badge{position:absolute;top:.8rem;right:.8rem;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;background:var(--red);padding:.3rem .55rem;border-radius:2rem}
 .t .ic{position:absolute;top:.8rem;left:.8rem;width:3rem;height:3rem;border-radius:.75rem;border:2px solid rgba(255,255,255,.7)}
