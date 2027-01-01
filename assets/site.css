@@ -81,6 +81,12 @@ li{list-style:none}
 .points li{padding:.6rem 0;border-top:1px solid var(--line)}
 .points li:last-child{border-bottom:1px solid var(--line)}
 
+/* An upright film, or the picture that leads to it */
+.film{display:block;width:100%;max-width:24rem;height:auto;margin:0 auto;aspect-ratio:9/16;border-radius:1.4rem;overflow:hidden;background:var(--ink)}
+.film img{display:block;width:100%;height:auto}
+.stage{position:relative}
+.play{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);border:0;font:inherit;font-weight:700;white-space:nowrap;cursor:pointer}
+
 /* Paintings with a name and a line of text */
 .wall{display:grid;gap:1.3rem}
 .wall li>*{display:grid;grid-template:auto 1fr/6.6rem 1fr;gap:.3rem 1rem;color:inherit;text-decoration:none}
